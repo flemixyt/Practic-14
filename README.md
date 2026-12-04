@@ -4,7 +4,7 @@ Discipline: "Разработка мобильных приложений"
 Tags: [flutter, standard-widgets, layout, stateful, row, column, stack, listview, gridview, gestures, forms]
 ---
 
-# 📋 ПРАКТИЧЕСКАЯ РАБОТА №13 @flemixyt: "Стандартные виджеты во Flutter (Layout, Scrollable, Interactive, Forms)"
+# 📋 ПРАКТИЧЕСКАЯ РАБОТА №14 @flemixyt: "Стандартные виджеты во Flutter (Layout, Scrollable, Interactive, Forms)"
 
 > [!NOTE]
 > **Цель работы:** Глубоко изучить стандартную палитру встроенных виджетов Flutter. Научиться выстраивать адаптивные макеты с использованием `Container`, `Padding`, `Align`, `SizedBox`, управлять распределением пространства в `Row`, `Column`, `Stack` и `Wrap`, освоить виртуализированные списки (`ListView.builder`, `GridView.builder`), обрабатывать жесты через `InkWell` и `GestureDetector`, а также создавать защищенные формы ввода данных (`TextFormField`).
